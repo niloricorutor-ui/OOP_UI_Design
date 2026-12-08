@@ -26,29 +26,286 @@ public class HomePanel extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jLabel1 = new javax.swing.JLabel();
+        pnlManageProduct = new javax.swing.JPanel();
+        IconManageProducts = new javax.swing.JLabel();
+        lblManageProducts = new javax.swing.JLabel();
+        pnlOrders = new javax.swing.JPanel();
+        iconViewOrder = new javax.swing.JLabel();
+        lblViewOrders = new javax.swing.JLabel();
+        pnlTotalProucts = new javax.swing.JPanel();
+        IconTotalPRoduct = new javax.swing.JLabel();
+        lblTotalProducts = new javax.swing.JLabel();
+        lblTotalProductsValue = new javax.swing.JLabel();
+        pnlTotalStocks = new javax.swing.JPanel();
+        IconTotalStocks = new javax.swing.JLabel();
+        lblTotalStocks = new javax.swing.JLabel();
+        lblTotalStocksValue = new javax.swing.JLabel();
+        pnlTotalOrders = new javax.swing.JPanel();
+        IconTotalOrders = new javax.swing.JLabel();
+        lblTotalORders = new javax.swing.JLabel();
+        lblTotalOrdersValue = new javax.swing.JLabel();
+        lblQuickActions = new javax.swing.JLabel();
 
-        setBackground(new java.awt.Color(153, 153, 153));
+        setBackground(new java.awt.Color(46, 63, 63));
+        setToolTipText("");
+        setMaximumSize(new java.awt.Dimension(800, 480));
+        setPreferredSize(new java.awt.Dimension(800, 480));
 
-        jLabel1.setBackground(new java.awt.Color(255, 255, 255));
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 36)); // NOI18N
-        jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel1.setText("this is a dashboard panel");
+        pnlManageProduct.setBackground(new java.awt.Color(34, 48, 48));
+        pnlManageProduct.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        pnlManageProduct.setForeground(new java.awt.Color(46, 63, 63));
+
+        IconManageProducts.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        IconManageProducts.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/qckActTotalProduct.png"))); // NOI18N
+
+        lblManageProducts.setBackground(new java.awt.Color(46, 63, 63));
+        lblManageProducts.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        lblManageProducts.setForeground(new java.awt.Color(187, 165, 143));
+        lblManageProducts.setText("Manage Products");
+
+        javax.swing.GroupLayout pnlManageProductLayout = new javax.swing.GroupLayout(pnlManageProduct);
+        pnlManageProduct.setLayout(pnlManageProductLayout);
+        pnlManageProductLayout.setHorizontalGroup(
+            pnlManageProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlManageProductLayout.createSequentialGroup()
+                .addGap(50, 50, 50)
+                .addGroup(pnlManageProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblManageProducts)
+                    .addGroup(pnlManageProductLayout.createSequentialGroup()
+                        .addGap(54, 54, 54)
+                        .addComponent(IconManageProducts)))
+                .addContainerGap(55, Short.MAX_VALUE))
+        );
+        pnlManageProductLayout.setVerticalGroup(
+            pnlManageProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlManageProductLayout.createSequentialGroup()
+                .addGap(14, 14, 14)
+                .addComponent(IconManageProducts)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(lblManageProducts)
+                .addContainerGap(15, Short.MAX_VALUE))
+        );
+
+        pnlOrders.setBackground(new java.awt.Color(34, 48, 48));
+        pnlOrders.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        pnlOrders.setForeground(new java.awt.Color(46, 63, 63));
+
+        iconViewOrder.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        iconViewOrder.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/qckAcTotalOrders.png"))); // NOI18N
+
+        lblViewOrders.setBackground(new java.awt.Color(46, 63, 63));
+        lblViewOrders.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        lblViewOrders.setForeground(new java.awt.Color(187, 165, 143));
+        lblViewOrders.setText("View Orders");
+
+        javax.swing.GroupLayout pnlOrdersLayout = new javax.swing.GroupLayout(pnlOrders);
+        pnlOrders.setLayout(pnlOrdersLayout);
+        pnlOrdersLayout.setHorizontalGroup(
+            pnlOrdersLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlOrdersLayout.createSequentialGroup()
+                .addGap(96, 96, 96)
+                .addComponent(iconViewOrder)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlOrdersLayout.createSequentialGroup()
+                .addContainerGap(73, Short.MAX_VALUE)
+                .addComponent(lblViewOrders)
+                .addGap(69, 69, 69))
+        );
+        pnlOrdersLayout.setVerticalGroup(
+            pnlOrdersLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlOrdersLayout.createSequentialGroup()
+                .addGap(15, 15, 15)
+                .addComponent(iconViewOrder)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(lblViewOrders)
+                .addContainerGap(14, Short.MAX_VALUE))
+        );
+
+        pnlTotalProucts.setBackground(new java.awt.Color(77, 208, 200));
+        pnlTotalProucts.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        pnlTotalProucts.setForeground(new java.awt.Color(46, 63, 63));
+
+        IconTotalPRoduct.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/TotalProducts.png"))); // NOI18N
+
+        lblTotalProducts.setBackground(new java.awt.Color(46, 63, 63));
+        lblTotalProducts.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        lblTotalProducts.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalProducts.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblTotalProducts.setText("Total Products");
+
+        lblTotalProductsValue.setFont(new java.awt.Font("Segoe UI", 1, 22)); // NOI18N
+        lblTotalProductsValue.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalProductsValue.setText("90");
+
+        javax.swing.GroupLayout pnlTotalProuctsLayout = new javax.swing.GroupLayout(pnlTotalProucts);
+        pnlTotalProucts.setLayout(pnlTotalProuctsLayout);
+        pnlTotalProuctsLayout.setHorizontalGroup(
+            pnlTotalProuctsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlTotalProuctsLayout.createSequentialGroup()
+                .addGap(63, 63, 63)
+                .addGroup(pnlTotalProuctsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlTotalProuctsLayout.createSequentialGroup()
+                        .addGap(33, 33, 33)
+                        .addComponent(IconTotalPRoduct))
+                    .addGroup(pnlTotalProuctsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                        .addComponent(lblTotalProductsValue)
+                        .addComponent(lblTotalProducts)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        pnlTotalProuctsLayout.setVerticalGroup(
+            pnlTotalProuctsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlTotalProuctsLayout.createSequentialGroup()
+                .addGap(29, 29, 29)
+                .addComponent(IconTotalPRoduct)
+                .addGap(29, 29, 29)
+                .addComponent(lblTotalProducts)
+                .addGap(34, 34, 34)
+                .addComponent(lblTotalProductsValue)
+                .addContainerGap(37, Short.MAX_VALUE))
+        );
+
+        pnlTotalStocks.setBackground(new java.awt.Color(242, 140, 91));
+        pnlTotalStocks.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        pnlTotalStocks.setForeground(new java.awt.Color(46, 63, 63));
+
+        IconTotalStocks.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/TotalStocks.png"))); // NOI18N
+
+        lblTotalStocks.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        lblTotalStocks.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalStocks.setText("Total Stocks");
+
+        lblTotalStocksValue.setFont(new java.awt.Font("Segoe UI", 1, 22)); // NOI18N
+        lblTotalStocksValue.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalStocksValue.setText("1230");
+
+        javax.swing.GroupLayout pnlTotalStocksLayout = new javax.swing.GroupLayout(pnlTotalStocks);
+        pnlTotalStocks.setLayout(pnlTotalStocksLayout);
+        pnlTotalStocksLayout.setHorizontalGroup(
+            pnlTotalStocksLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlTotalStocksLayout.createSequentialGroup()
+                .addContainerGap(76, Short.MAX_VALUE)
+                .addGroup(pnlTotalStocksLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(lblTotalStocksValue)
+                    .addComponent(lblTotalStocks)
+                    .addComponent(IconTotalStocks))
+                .addGap(70, 70, 70))
+        );
+        pnlTotalStocksLayout.setVerticalGroup(
+            pnlTotalStocksLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlTotalStocksLayout.createSequentialGroup()
+                .addGap(29, 29, 29)
+                .addComponent(IconTotalStocks)
+                .addGap(26, 26, 26)
+                .addComponent(lblTotalStocks)
+                .addGap(31, 31, 31)
+                .addComponent(lblTotalStocksValue)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+
+        pnlTotalOrders.setBackground(new java.awt.Color(245, 193, 138));
+        pnlTotalOrders.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        pnlTotalOrders.setForeground(new java.awt.Color(46, 63, 63));
+
+        IconTotalOrders.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/TotalOrders.png"))); // NOI18N
+
+        lblTotalORders.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        lblTotalORders.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalORders.setText("Total Orders");
+
+        lblTotalOrdersValue.setFont(new java.awt.Font("Segoe UI", 1, 22)); // NOI18N
+        lblTotalOrdersValue.setForeground(new java.awt.Color(46, 63, 63));
+        lblTotalOrdersValue.setText("450");
+
+        javax.swing.GroupLayout pnlTotalOrdersLayout = new javax.swing.GroupLayout(pnlTotalOrders);
+        pnlTotalOrders.setLayout(pnlTotalOrdersLayout);
+        pnlTotalOrdersLayout.setHorizontalGroup(
+            pnlTotalOrdersLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlTotalOrdersLayout.createSequentialGroup()
+                .addGap(63, 63, 63)
+                .addGroup(pnlTotalOrdersLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(lblTotalOrdersValue)
+                    .addComponent(lblTotalORders)
+                    .addComponent(IconTotalOrders))
+                .addContainerGap(64, Short.MAX_VALUE))
+        );
+        pnlTotalOrdersLayout.setVerticalGroup(
+            pnlTotalOrdersLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlTotalOrdersLayout.createSequentialGroup()
+                .addGap(38, 38, 38)
+                .addComponent(IconTotalOrders)
+                .addGap(18, 18, 18)
+                .addComponent(lblTotalORders)
+                .addGap(32, 32, 32)
+                .addComponent(lblTotalOrdersValue)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+
+        lblQuickActions.setFont(new java.awt.Font("Segoe UI", 1, 16)); // NOI18N
+        lblQuickActions.setForeground(new java.awt.Color(187, 165, 143));
+        lblQuickActions.setText("Quick Actions");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, 700, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(15, 15, 15)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(lblQuickActions)
+                    .addComponent(pnlTotalProucts, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(pnlManageProduct, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 37, Short.MAX_VALUE)
+                        .addComponent(pnlTotalStocks, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(pnlTotalOrders, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(23, 23, 23))
+                    .addGroup(layout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(pnlOrders, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, 459, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(17, 17, 17)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(pnlTotalStocks, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(pnlTotalOrders, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(pnlTotalProucts, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(41, 41, 41)
+                .addComponent(lblQuickActions)
+                .addGap(32, 32, 32)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(pnlManageProduct, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(pnlOrders, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(56, Short.MAX_VALUE))
         );
+
+        pnlTotalProucts.getAccessibleContext().setAccessibleName("241");
     }// </editor-fold>//GEN-END:initComponents
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel IconManageProducts;
+    private javax.swing.JLabel IconTotalOrders;
+    private javax.swing.JLabel IconTotalPRoduct;
+    private javax.swing.JLabel IconTotalStocks;
+    private javax.swing.JLabel iconViewOrder;
+    private javax.swing.JLabel lblManageProducts;
+    private javax.swing.JLabel lblQuickActions;
+    private javax.swing.JLabel lblTotalORders;
+    private javax.swing.JLabel lblTotalOrdersValue;
+    private javax.swing.JLabel lblTotalProducts;
+    private javax.swing.JLabel lblTotalProductsValue;
+    private javax.swing.JLabel lblTotalStocks;
+    private javax.swing.JLabel lblTotalStocksValue;
+    private javax.swing.JLabel lblViewOrders;
+    private javax.swing.JPanel pnlManageProduct;
+    private javax.swing.JPanel pnlOrders;
+    private javax.swing.JPanel pnlTotalOrders;
+    private javax.swing.JPanel pnlTotalProucts;
+    private javax.swing.JPanel pnlTotalStocks;
     // End of variables declaration//GEN-END:variables
 }

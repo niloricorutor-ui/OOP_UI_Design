@@ -1,302 +1,290 @@
 package oop_uidesign;
 
-import java.awt.CardLayout;
-import java.awt.Color;
-
 public class OrderManagement extends javax.swing.JFrame {
 
-    private final java.awt.Color paneClick = new java.awt.Color(34, 48, 48);
+    private final java.awt.Color pnlClick = new java.awt.Color(9,48,48);
+    private final java.awt.Color pnldefault = new java.awt.Color(34, 48, 48);
+    
     
     public OrderManagement() {
         initComponents();
         
-        //add code for Store Logo and another title then refractor change color pallete
-        setTitle("Snack & Stack - Dashboard");
+        setTitle("Snack & Stack - Order Management");
         setIconImage(new javax.swing.ImageIcon(getClass().getResource("/icons/Storelogo60x60.png")).getImage());
         
         setLocationRelativeTo(null);
-
+        
         setResizable(false);
-
-        btndashB.setOpaque(true);
-        btndashB.setBackground(paneClick);
-
+        btnOrder.setOpaque(true);
+        showPage(new OrderPanel());
+        btnOrder.setBackground(pnlClick);
+        
+        
     }
 
-    private void initContentCards() {
-
-    }
-
+  
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
         mainPanel = new javax.swing.JPanel();
         topPanel = new javax.swing.JPanel();
-        Title = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
-        sidepanel = new javax.swing.JPanel();
-        btndashB = new javax.swing.JPanel();
+        lblTitle = new javax.swing.JLabel();
+        lblLogo = new javax.swing.JLabel();
         jLabel1 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
-        btnproduct = new javax.swing.JPanel();
-        productM = new javax.swing.JLabel();
-        jLabel4 = new javax.swing.JLabel();
-        btnorder = new javax.swing.JPanel();
+        sidePanel = new javax.swing.JPanel();
+        lblLogout = new javax.swing.JLabel();
+        btnDashboard = new javax.swing.JPanel();
+        jLabel3 = new javax.swing.JLabel();
         jLabel6 = new javax.swing.JLabel();
-        productM1 = new javax.swing.JLabel();
-        iconlogout = new javax.swing.JLabel();
-        btnlogout = new javax.swing.JLabel();
-        lbltitle = new javax.swing.JLabel();
-        contentPanel = new javax.swing.JPanel();
+        btnProduct = new javax.swing.JPanel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        btnOrder = new javax.swing.JPanel();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel7 = new javax.swing.JLabel();
         jLabel8 = new javax.swing.JLabel();
+        contentPanel = new javax.swing.JPanel();
+        lblContentTitle = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setSize(new java.awt.Dimension(1000, 600));
 
-        mainPanel.setBackground(new java.awt.Color(153, 153, 153));
-        mainPanel.setCursor(new java.awt.Cursor(java.awt.Cursor.DEFAULT_CURSOR));
-        mainPanel.setMinimumSize(new java.awt.Dimension(1000, 600));
-        mainPanel.setPreferredSize(new java.awt.Dimension(1000, 600));
+        mainPanel.setBackground(new java.awt.Color(51, 51, 51));
+        mainPanel.setForeground(new java.awt.Color(232, 217, 205));
         mainPanel.setLayout(null);
 
-        topPanel.setBackground(new java.awt.Color(34, 48, 48));
-        topPanel.setPreferredSize(new java.awt.Dimension(1000, 50));
+        topPanel.setBackground(new java.awt.Color(9, 48, 48));
+        topPanel.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
 
-        Title.setBackground(new java.awt.Color(25, 118, 210));
-        Title.setFont(new java.awt.Font("Berlin Sans FB Demi", 1, 24)); // NOI18N
-        Title.setForeground(new java.awt.Color(187, 165, 143));
-        Title.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        Title.setText("Snack & Stack");
+        lblTitle.setBackground(new java.awt.Color(255, 255, 255));
+        lblTitle.setFont(new java.awt.Font("Berlin Sans FB Demi", 1, 34)); // NOI18N
+        lblTitle.setForeground(new java.awt.Color(187, 165, 143));
+        lblTitle.setText("Snack & Stack");
 
-        jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
-        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/Storelogo50x50 (1).png"))); // NOI18N
-        jLabel2.setText("jLabel2");
+        lblLogo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblLogo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/Storelogo70x70.png"))); // NOI18N
+
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 10)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(232, 217, 205));
+        jLabel1.setText("Grocery Store");
 
         javax.swing.GroupLayout topPanelLayout = new javax.swing.GroupLayout(topPanel);
         topPanel.setLayout(topPanelLayout);
         topPanelLayout.setHorizontalGroup(
             topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(topPanelLayout.createSequentialGroup()
-                .addGap(15, 15, 15)
-                .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap()
+                .addComponent(lblLogo, javax.swing.GroupLayout.PREFERRED_SIZE, 76, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(Title, javax.swing.GroupLayout.PREFERRED_SIZE, 176, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(753, Short.MAX_VALUE))
+                .addGroup(topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblTitle)
+                    .addGroup(topPanelLayout.createSequentialGroup()
+                        .addGap(6, 6, 6)
+                        .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 106, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(699, Short.MAX_VALUE))
         );
         topPanelLayout.setVerticalGroup(
             topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(topPanelLayout.createSequentialGroup()
-                .addGroup(topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(Title, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, topPanelLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(topPanelLayout.createSequentialGroup()
+                        .addGap(0, 0, Short.MAX_VALUE)
+                        .addComponent(lblTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 18, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(lblLogo, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
         );
 
         mainPanel.add(topPanel);
-        topPanel.setBounds(0, 0, 1000, 50);
+        topPanel.setBounds(0, 0, 1000, 88);
 
-        sidepanel.setBackground(new java.awt.Color(82, 61, 53));
+        sidePanel.setBackground(new java.awt.Color(82, 61, 53));
+        sidePanel.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
+        sidePanel.setMinimumSize(new java.awt.Dimension(204, 520));
 
-        btndashB.setBackground(new java.awt.Color(82, 61, 53));
-        btndashB.setForeground(new java.awt.Color(80, 112, 210));
-        btndashB.addMouseListener(new java.awt.event.MouseAdapter() {
+        lblLogout.setBackground(new java.awt.Color(187, 165, 143));
+        lblLogout.setFont(new java.awt.Font("Segoe UI", 1, 16)); // NOI18N
+        lblLogout.setForeground(new java.awt.Color(187, 165, 143));
+        lblLogout.setText("Logout");
+        lblLogout.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
-                btndashBMouseClicked(evt);
-            }
-            public void mousePressed(java.awt.event.MouseEvent evt) {
-                btndashBMousePressed(evt);
+                lblLogoutMouseClicked(evt);
             }
         });
 
-        jLabel1.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
-        jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/sidebarDashboard.png"))); // NOI18N
-
-        jLabel5.setBackground(new java.awt.Color(255, 255, 255));
-        jLabel5.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
-        jLabel5.setForeground(new java.awt.Color(187, 165, 143));
-        jLabel5.setText("Dashboard");
-        jLabel5.setPreferredSize(new java.awt.Dimension(82, 50));
-        jLabel5.addMouseListener(new java.awt.event.MouseAdapter() {
+        btnDashboard.setBackground(new java.awt.Color(34, 48, 48));
+        btnDashboard.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
-                jLabel5MouseClicked(evt);
+                btnDashboardMouseClicked(evt);
             }
         });
 
-        javax.swing.GroupLayout btndashBLayout = new javax.swing.GroupLayout(btndashB);
-        btndashB.setLayout(btndashBLayout);
-        btndashBLayout.setHorizontalGroup(
-            btndashBLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(btndashBLayout.createSequentialGroup()
-                .addGap(16, 16, 16)
-                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(54, Short.MAX_VALUE))
-        );
-        btndashBLayout.setVerticalGroup(
-            btndashBLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, btndashBLayout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addGroup(btndashBLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(21, 21, 21))
-        );
+        jLabel3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/sidebarDashboard.png"))); // NOI18N
 
-        btnproduct.setBackground(new java.awt.Color(82, 61, 53));
-        btnproduct.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                btnproductMouseClicked(evt);
-            }
-            public void mousePressed(java.awt.event.MouseEvent evt) {
-                btnproductMousePressed(evt);
-            }
-        });
-
-        productM.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        productM.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/productSidebar.png"))); // NOI18N
-
-        jLabel4.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
-        jLabel4.setForeground(new java.awt.Color(187, 165, 143));
-        jLabel4.setText("Product");
-
-        javax.swing.GroupLayout btnproductLayout = new javax.swing.GroupLayout(btnproduct);
-        btnproduct.setLayout(btnproductLayout);
-        btnproductLayout.setHorizontalGroup(
-            btnproductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(btnproductLayout.createSequentialGroup()
-                .addGap(14, 14, 14)
-                .addComponent(productM, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel4)
-                .addContainerGap(79, Short.MAX_VALUE))
-        );
-        btnproductLayout.setVerticalGroup(
-            btnproductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-            .addGroup(btnproductLayout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addGroup(btnproductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(productM, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel4))
-                .addGap(13, 13, 13))
-        );
-
-        btnorder.setBackground(new java.awt.Color(82, 61, 53));
-        btnorder.setMaximumSize(new java.awt.Dimension(200, 50));
-        btnorder.setMinimumSize(new java.awt.Dimension(100, 36));
-        btnorder.setPreferredSize(new java.awt.Dimension(200, 50));
-        btnorder.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                btnorderMouseClicked(evt);
-            }
-        });
-        btnorder.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
-
-        jLabel6.setFont(new java.awt.Font("Calibri", 1, 18)); // NOI18N
+        jLabel6.setFont(new java.awt.Font("Arial", 1, 16)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(187, 165, 143));
-        jLabel6.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel6.setText("Order ");
-        jLabel6.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                jLabel6MouseClicked(evt);
-            }
-            public void mousePressed(java.awt.event.MouseEvent evt) {
-                jLabel6MousePressed(evt);
-            }
-        });
-        btnorder.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(51, 13, -1, -1));
+        jLabel6.setText("Dashboard");
 
-        productM1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        productM1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/OrderM.png"))); // NOI18N
-        btnorder.add(productM1, new org.netbeans.lib.awtextra.AbsoluteConstraints(14, 6, 31, 30));
-
-        iconlogout.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
-        iconlogout.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/logout18.png"))); // NOI18N
-        iconlogout.setText("jLabel9");
-
-        btnlogout.setFont(new java.awt.Font("Calibri", 1, 14)); // NOI18N
-        btnlogout.setForeground(new java.awt.Color(187, 165, 143));
-        btnlogout.setText("Logout");
-        btnlogout.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                btnlogoutMouseClicked(evt);
-            }
-        });
-
-        javax.swing.GroupLayout sidepanelLayout = new javax.swing.GroupLayout(sidepanel);
-        sidepanel.setLayout(sidepanelLayout);
-        sidepanelLayout.setHorizontalGroup(
-            sidepanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(sidepanelLayout.createSequentialGroup()
+        javax.swing.GroupLayout btnDashboardLayout = new javax.swing.GroupLayout(btnDashboard);
+        btnDashboard.setLayout(btnDashboardLayout);
+        btnDashboardLayout.setHorizontalGroup(
+            btnDashboardLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(btnDashboardLayout.createSequentialGroup()
                 .addContainerGap()
-                .addGroup(sidepanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnproduct, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnorder, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btndashB, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(sidepanelLayout.createSequentialGroup()
-                        .addComponent(iconlogout, javax.swing.GroupLayout.PREFERRED_SIZE, 20, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(btnlogout, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel6)
+                .addContainerGap(44, Short.MAX_VALUE))
         );
-        sidepanelLayout.setVerticalGroup(
-            sidepanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(sidepanelLayout.createSequentialGroup()
+        btnDashboardLayout.setVerticalGroup(
+            btnDashboardLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(btnDashboardLayout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(btndashB, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnproduct, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnorder, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(379, 379, 379)
-                .addGroup(sidepanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnlogout, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(iconlogout, javax.swing.GroupLayout.DEFAULT_SIZE, 33, Short.MAX_VALUE)))
+                .addGroup(btnDashboardLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(jLabel6)
+                    .addComponent(jLabel3, javax.swing.GroupLayout.DEFAULT_SIZE, 52, Short.MAX_VALUE))
+                .addContainerGap())
         );
 
-        btnorder.getAccessibleContext().setAccessibleDescription("50");
+        btnProduct.setBackground(new java.awt.Color(34, 48, 48));
+        btnProduct.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnProductMouseClicked(evt);
+            }
+        });
 
-        mainPanel.add(sidepanel);
-        sidepanel.setBounds(0, 50, 200, 550);
+        jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/productSidebar.png"))); // NOI18N
 
-        lbltitle.setBackground(new java.awt.Color(34, 48, 48));
-        lbltitle.setFont(new java.awt.Font("Calibri", 1, 20)); // NOI18N
-        lbltitle.setForeground(new java.awt.Color(34, 48, 48));
-        lbltitle.setText("Dashboard");
-        mainPanel.add(lbltitle);
-        lbltitle.setBounds(210, 70, 230, 25);
+        jLabel5.setFont(new java.awt.Font("Arial", 1, 16)); // NOI18N
+        jLabel5.setForeground(new java.awt.Color(187, 165, 143));
+        jLabel5.setText("Product");
 
-        contentPanel.setBackground(new java.awt.Color(255, 255, 255));
-        contentPanel.setName(""); // NOI18N
+        javax.swing.GroupLayout btnProductLayout = new javax.swing.GroupLayout(btnProduct);
+        btnProduct.setLayout(btnProductLayout);
+        btnProductLayout.setHorizontalGroup(
+            btnProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(btnProductLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(56, Short.MAX_VALUE))
+        );
+        btnProductLayout.setVerticalGroup(
+            btnProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(btnProductLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(btnProductLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(jLabel5)
+                    .addComponent(jLabel2, javax.swing.GroupLayout.DEFAULT_SIZE, 52, Short.MAX_VALUE))
+                .addContainerGap())
+        );
 
-        jLabel8.setBackground(new java.awt.Color(153, 153, 153));
-        jLabel8.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnOrder.setBackground(new java.awt.Color(34, 48, 48));
+        btnOrder.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnOrderMouseClicked(evt);
+            }
+        });
+
+        jLabel4.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/OrderM.png"))); // NOI18N
+
+        jLabel7.setFont(new java.awt.Font("Arial", 1, 16)); // NOI18N
+        jLabel7.setForeground(new java.awt.Color(187, 165, 143));
+        jLabel7.setText("Order");
+
+        javax.swing.GroupLayout btnOrderLayout = new javax.swing.GroupLayout(btnOrder);
+        btnOrder.setLayout(btnOrderLayout);
+        btnOrderLayout.setHorizontalGroup(
+            btnOrderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(btnOrderLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel7)
+                .addContainerGap(82, Short.MAX_VALUE))
+        );
+        btnOrderLayout.setVerticalGroup(
+            btnOrderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, btnOrderLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(btnOrderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(jLabel7)
+                    .addComponent(jLabel4, javax.swing.GroupLayout.DEFAULT_SIZE, 52, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+
         jLabel8.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel8.setText("this is a dashboard panel");
-        jLabel8.setOpaque(true);
-        jLabel8.setPreferredSize(new java.awt.Dimension(169, 600));
+        jLabel8.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/logout18.png"))); // NOI18N
+
+        javax.swing.GroupLayout sidePanelLayout = new javax.swing.GroupLayout(sidePanel);
+        sidePanel.setLayout(sidePanelLayout);
+        sidePanelLayout.setHorizontalGroup(
+            sidePanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(sidePanelLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(sidePanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(sidePanelLayout.createSequentialGroup()
+                        .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(lblLogout, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(btnDashboard, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnProduct, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnOrder, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(8, Short.MAX_VALUE))
+        );
+        sidePanelLayout.setVerticalGroup(
+            sidePanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(sidePanelLayout.createSequentialGroup()
+                .addGap(41, 41, 41)
+                .addComponent(btnDashboard, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(btnProduct, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(btnOrder, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 217, Short.MAX_VALUE)
+                .addGroup(sidePanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                    .addComponent(lblLogout, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
+        );
+
+        mainPanel.add(sidePanel);
+        sidePanel.setBounds(0, 80, 200, 520);
+
+        contentPanel.setBackground(new java.awt.Color(46, 63, 63));
+        contentPanel.setBorder(javax.swing.BorderFactory.createTitledBorder(""));
 
         javax.swing.GroupLayout contentPanelLayout = new javax.swing.GroupLayout(contentPanel);
         contentPanel.setLayout(contentPanelLayout);
         contentPanelLayout.setHorizontalGroup(
             contentPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jLabel8, javax.swing.GroupLayout.DEFAULT_SIZE, 800, Short.MAX_VALUE)
+            .addGap(0, 798, Short.MAX_VALUE)
         );
         contentPanelLayout.setVerticalGroup(
             contentPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jLabel8, javax.swing.GroupLayout.DEFAULT_SIZE, 510, Short.MAX_VALUE)
+            .addGap(0, 478, Short.MAX_VALUE)
         );
 
         mainPanel.add(contentPanel);
-        contentPanel.setBounds(200, 90, 800, 510);
+        contentPanel.setBounds(200, 120, 800, 480);
+
+        lblContentTitle.setFont(new java.awt.Font("Segoe UI", 1, 20)); // NOI18N
+        lblContentTitle.setForeground(new java.awt.Color(187, 165, 143));
+        lblContentTitle.setText("Dashboard");
+        mainPanel.add(lblContentTitle);
+        lblContentTitle.setBounds(230, 90, 250, 27);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(mainPanel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+            .addComponent(mainPanel, javax.swing.GroupLayout.PREFERRED_SIZE, 1000, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -306,128 +294,76 @@ public class OrderManagement extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void btndashBMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btndashBMousePressed
-
-        btndashB.setOpaque(true);
-        btndashB.setBackground(paneClick);
-    }//GEN-LAST:event_btndashBMousePressed
-
-    private void btnproductMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnproductMousePressed
-        btnproduct.setOpaque(true);
-        btnproduct.setBackground(paneClick);
-    }//GEN-LAST:event_btnproductMousePressed
-
-    private void jLabel5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jLabel5MouseClicked
-
-    }//GEN-LAST:event_jLabel5MouseClicked
-
-    private void jLabel6MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jLabel6MousePressed
-        btnorder.setOpaque(true);
-        btnorder.setBackground(paneClick);
-    }//GEN-LAST:event_jLabel6MousePressed
-
-    private void btndashBMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btndashBMouseClicked
-        selectMenu(btndashB, "Dashboard ");
-        showPage(new HomePanel());
-    }//GEN-LAST:event_btndashBMouseClicked
-
-    private void btnproductMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnproductMouseClicked
-        selectMenu(btnproduct, "Product Management");
-        showPage(new ProductPanel());
-    }//GEN-LAST:event_btnproductMouseClicked
-
-    private void jLabel6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jLabel6MouseClicked
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jLabel6MouseClicked
-
-    private void btnorderMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnorderMouseClicked
-        selectMenu(btnorder, "Order Management");
-        showPage(new OrderPanel());
-    }//GEN-LAST:event_btnorderMouseClicked
-
-    private void btnlogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnlogoutMouseClicked
-        int choice = javax.swing.JOptionPane.showConfirmDialog(this, "Confirm Logout?", "NO", javax.swing.JOptionPane.YES_NO_OPTION);
-
-        if (choice == javax.swing.JOptionPane.YES_OPTION) {
+    private void lblLogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_lblLogoutMouseClicked
+        int choice = javax.swing.JOptionPane.showConfirmDialog(this, "Confirm Logout?", "Confirmation",javax.swing.JOptionPane.YES_NO_OPTION);
+        
+        if(choice == javax.swing.JOptionPane.YES_OPTION){
             this.dispose();
         }
-    }//GEN-LAST:event_btnlogoutMouseClicked
+    }//GEN-LAST:event_lblLogoutMouseClicked
 
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ClassNotFoundException ex) {
-            java.util.logging.Logger.getLogger(OrderManagement.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
-        } catch (InstantiationException ex) {
-            java.util.logging.Logger.getLogger(OrderManagement.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
-        } catch (IllegalAccessException ex) {
-            java.util.logging.Logger.getLogger(OrderManagement.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
-        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(OrderManagement.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
+    private void btnDashboardMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnDashboardMouseClicked
+        lblContentTitle.setText("Dashboard");
+        btnDashboard.setBackground(pnlClick);
+        btnProduct.setBackground(pnldefault);
+        btnOrder.setBackground(pnldefault);
+        showPage(new HomePanel());
+    }//GEN-LAST:event_btnDashboardMouseClicked
 
-        /* Create and display the form */
-        java.awt.EventQueue.invokeLater(new Runnable() {
-            public void run() {
+    private void btnProductMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnProductMouseClicked
+        lblContentTitle.setText("Product Management");
+        btnDashboard.setBackground(pnldefault);
+        btnProduct.setBackground(pnlClick);
+        btnOrder.setBackground(pnldefault);
+        showPage(new ProductPanel());
+    }//GEN-LAST:event_btnProductMouseClicked
 
-                new OrderManagement().setVisible(true);
-            }
+    private void btnOrderMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnOrderMouseClicked
+        lblContentTitle.setText("Order Management");
+        btnDashboard.setBackground(pnldefault);
+        btnProduct.setBackground(pnldefault);
+        btnOrder.setBackground(pnlClick);
+        showPage(new OrderPanel());
+    }//GEN-LAST:event_btnOrderMouseClicked
 
-        });
-    }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel Title;
-    private javax.swing.JPanel btndashB;
-    private javax.swing.JLabel btnlogout;
-    private javax.swing.JPanel btnorder;
-    private javax.swing.JPanel btnproduct;
+    private javax.swing.JPanel btnDashboard;
+    private javax.swing.JPanel btnOrder;
+    private javax.swing.JPanel btnProduct;
     private javax.swing.JPanel contentPanel;
-    private javax.swing.JLabel iconlogout;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
     private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
-    private javax.swing.JLabel lbltitle;
+    private javax.swing.JLabel lblContentTitle;
+    private javax.swing.JLabel lblLogo;
+    private javax.swing.JLabel lblLogout;
+    private javax.swing.JLabel lblTitle;
     private javax.swing.JPanel mainPanel;
-    private javax.swing.JLabel productM;
-    private javax.swing.JLabel productM1;
-    private javax.swing.JPanel sidepanel;
+    private javax.swing.JPanel sidePanel;
     private javax.swing.JPanel topPanel;
     // End of variables declaration//GEN-END:variables
-
-    private void selectMenu(javax.swing.JPanel selected, String title) {
-        javax.swing.JPanel[] menus = {btndashB, btnproduct, btnorder};
-
-        for (javax.swing.JPanel menu : menus) {
-            menu.setBackground(sidepanel.getBackground());
-        }
-        selected.setBackground(new java.awt.Color(34, 48, 48));
-        lbltitle.setText(title);
-        sidepanel.repaint();
+private void selectMenu(javax.swing.JPanel selected, String title ){
+    javax.swing.JPanel[] menus = {btnDashboard, btnProduct, btnOrder};
+    
+    for(javax.swing.JPanel menu : menus){
+        menu.setBackground(sidePanel.getBackground());
     }
-
-    private void showPage(javax.swing.JPanel page) {
+    selected.setBackground(new java.awt.Color(9,48,48));
+    lblTitle.setText(title);
+    sidePanel.repaint();
+}
+    private void showPage(javax.swing.JPanel page){
         contentPanel.removeAll();
         contentPanel.setLayout(new java.awt.BorderLayout());
         contentPanel.add(page, java.awt.BorderLayout.CENTER);
         contentPanel.revalidate();
         contentPanel.repaint();
+        
     }
 }
